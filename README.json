@@ -14,8 +14,8 @@
             "id": 817345,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-26T08:04:52Z",
-            "open_issues": 97,
+            "last_commit": "2026-12-01T12:26:07Z",
+            "open_issues": 96,
             "owner": "tj",
             "repo": "git-extras",
             "stars": 18134,
@@ -88,7 +88,7 @@
             "open_issues": 294,
             "owner": "mislav",
             "repo": "hub",
-            "stars": 22958,
+            "stars": 22956,
             "topics": [
               "git",
               "github-api",
@@ -227,11 +227,11 @@
             "id": 13021798,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T05:56:19Z",
+            "last_commit": "2026-12-01T16:05:09Z",
             "open_issues": 519,
             "owner": "git-lfs",
             "repo": "git-lfs",
-            "stars": 14635,
+            "stars": 14639,
             "topics": [
               "git",
               "git-lfs",
@@ -327,7 +327,7 @@
             "open_issues": 7,
             "owner": "frostming",
             "repo": "legit",
-            "stars": 5675,
+            "stars": 5676,
             "topics": [
               "cli",
               "git",
@@ -536,11 +536,11 @@
             "id": 19825320,
             "language": "Gherkin",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:20:59Z",
-            "open_issues": 60,
+            "last_commit": "2026-12-01T14:33:40Z",
+            "open_issues": 61,
             "owner": "git-town",
             "repo": "git-town",
-            "stars": 3405,
+            "stars": 3406,
             "topics": [
               "command-line",
               "git",
@@ -567,7 +567,7 @@
             "open_issues": 21,
             "owner": "jayphelps",
             "repo": "git-blame-someone-else",
-            "stars": 11730,
+            "stars": 11731,
             "topics": []
           },
           "title": "git-blame-someone-else",
@@ -588,7 +588,7 @@
             "open_issues": 3,
             "owner": "so-fancy",
             "repo": "diff-so-fancy",
-            "stars": 18130,
+            "stars": 18129,
             "topics": [
               "diff",
               "diff-highlight",
@@ -671,7 +671,7 @@
             "open_issues": 131,
             "owner": "awslabs",
             "repo": "git-secrets",
-            "stars": 13450,
+            "stars": 13451,
             "topics": []
           },
           "title": "git-secrets",
@@ -813,7 +813,7 @@
             "open_issues": 66,
             "owner": "donnemartin",
             "repo": "gitsome",
-            "stars": 7689,
+            "stars": 7688,
             "topics": [
               "cli",
               "cli-app",
@@ -908,7 +908,7 @@
             "open_issues": 24,
             "owner": "nilbuild",
             "repo": "git-standup",
-            "stars": 7855,
+            "stars": 7854,
             "topics": [
               "agile",
               "git",
@@ -933,11 +933,11 @@
             "id": 34230966,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T02:31:00Z",
-            "open_issues": 196,
+            "last_commit": "2026-12-02T07:24:56Z",
+            "open_issues": 184,
             "owner": "commitizen",
             "repo": "cz-cli",
-            "stars": 17503,
+            "stars": 17505,
             "topics": [
               "command-line",
               "commit-hooks",
@@ -1068,7 +1068,7 @@
             "open_issues": 112,
             "owner": "newren",
             "repo": "git-filter-repo",
-            "stars": 13579,
+            "stars": 13588,
             "topics": []
           },
           "title": "filter-repo",
@@ -1173,7 +1173,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:52:53.971Z",
+    "last_updated": "2026-12-02T16:44:24.976Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A curated list of add-ons that extend/enhance the git CLI.",
@@ -1185,7 +1185,7 @@
       "open_issues": 19,
       "owner": "stevemao",
       "repo": "awesome-git-addons",
-      "stars": 2219,
+      "stars": 2220,
       "topics": [
         "add-on",
         "add-ons",
